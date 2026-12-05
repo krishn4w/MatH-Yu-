@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" role="img" aria-labelledby="title">
+ <title id="title">MatH-Yu. A native Android math workspace.</title>
+ <defs>
+  <linearGradient id="base"><stop stop-color="#000"/><stop offset="1" stop-color="#0f0c0b"/></linearGradient>
+  <clipPath id="plot"><rect x="735" y="44" width="427" height="240" rx="18"/></clipPath>
+ </defs>
+ <rect width="1200" height="332" rx="22" fill="url(#base)"/>
+ <rect x="1" y="1" width="1198" height="330" rx="21" fill="none" stroke="#37312d"/>
+ <g transform="translate(43 38) scale(.8)"><path fill="#070707" stroke="#525252" stroke-width="0.7" d="M33,5H75Q103,5 103,33V75Q103,103 75,103H33Q5,103 5,75V33Q5,5 33,5Z"/><g transform="translate(54 54) scale(.89) translate(-54 -54)"><path stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M25,60V25Q25,15 34,15H74Q82,15 82,24V40M82,49V60M82,79V86Q82,94 74,94H34Q25,94 25,86V73" fill="none"/><path stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" d="M35,22H74Q76,22 76,24V35Q76,37 74,37H35Q32,37 32,35V24Q32,22 35,22Z" fill="none"/><path stroke="#FFFFFF" stroke-width="1.05" stroke-linecap="round" d="M36,29H41M38.5,26.5V31.5M44,29H49M52,27L56,31M52,31L56,27M59,29H64M61.5,26.8h0.2M61.5,31.2h0.2M67,27H73M68,27V32M71,27V32" fill="none"/><path stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M21,66H28L36,85L48,45H86M47,66C58,40 64,79 74,79C84,79 84,61 94,54" fill="none"/></g></g>
+ <g fill="#f6f5f3" font-family="system-ui, sans-serif">
+  <text x="139" y="74" fill="#ffae55" font-weight="650" font-size="15" letter-spacing="2.8">KRISHN4W  /  ANDROID</text>
+  <text x="50" y="190" font-weight="750" font-size="90" letter-spacing="-4">MatH-Yu</text>
+  <text x="54" y="240" fill="#dedad7" font-size="25">A native Android math workspace.</text>
+  <text x="54" y="281" fill="#a6a3a2" font-size="15" letter-spacing="2">CALCULATE  ·  SOLVE  ·  GRAPH  ·  CONVERT</text>
+ </g>
+ <rect x="735" y="44" width="427" height="240" rx="18" fill="#0b0b0b" stroke="#393836"/>
+ <g clip-path="url(#plot)">
+  <g fill="none" stroke="#242222"><path d="M750 48v236"/><path d="M786 48v236"/><path d="M822 48v236"/><path d="M858 48v236"/><path d="M894 48v236"/><path d="M930 48v236"/><path d="M966 48v236"/><path d="M1002 48v236"/><path d="M1038 48v236"/><path d="M1074 48v236"/><path d="M1110 48v236"/><path d="M1146 48v236"/><path d="M742 54h413"/><path d="M742 82h413"/><path d="M742 110h413"/><path d="M742 138h413"/><path d="M742 166h413"/><path d="M742 194h413"/><path d="M742 222h413"/><path d="M742 250h413"/><path d="M742 278h413"/></g>
+  <path d="M742 222h416M947 44v240" fill="none" stroke="#817772"/>
+  <path d="M745,17.0 L749,26.4 L753,35.6 L757,44.6 L761,53.5 L765,62.2 L769,70.6 L773,78.9 L777,87.0 L781,94.9 L785,102.6 L789,110.2 L793,117.5 L797,124.6 L801,131.6 L805,138.4 L809,145.0 L813,151.4 L817,157.6 L821,163.6 L825,169.4 L829,175.1 L833,180.6 L837,185.8 L841,190.9 L845,195.8 L849,200.5 L853,205.0 L857,209.4 L861,213.5 L865,217.4 L869,221.2 L873,224.8 L877,228.2 L881,231.4 L885,234.4 L889,237.2 L893,239.8 L897,242.3 L901,244.6 L905,246.6 L909,248.5 L913,250.2 L917,251.7 L921,253.0 L925,254.2 L929,255.1 L933,255.8 L937,256.4 L941,256.8 L945,257.0 L949,257.0 L953,256.8 L957,256.4 L961,255.8 L965,255.1 L969,254.2 L973,253.0 L977,251.7 L981,250.2 L985,248.5 L989,246.6 L993,244.6 L997,242.3 L1001,239.8 L1005,237.2 L1009,234.4 L1013,231.4 L1017,228.2 L1021,224.8 L1025,221.2 L1029,217.4 L1033,213.5 L1037,209.4 L1041,205.0 L1045,200.5 L1049,195.8 L1053,190.9 L1057,185.8 L1061,180.6 L1065,175.1 L1069,169.4 L1073,163.6 L1077,157.6 L1081,151.4 L1085,145.0 L1089,138.4 L1093,131.6 L1097,124.6 L1101,117.5 L1105,110.2 L1109,102.6 L1113,94.9 L1117,87.0 L1121,78.9 L1125,70.6 L1129,62.2 L1133,53.5 L1137,44.6 L1141,35.6 L1145,26.4 L1149,17.0 L1153,7.4" fill="none" stroke="#ffae55" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="947" cy="257" r="4.8" fill="#ffae55"/>
+  <circle cx="870" cy="222" r="4" fill="#ffae55"/><circle cx="1024" cy="222" r="4" fill="#ffae55"/>
+  <text x="897" y="75" fill="#ffbd7c" font-family="system-ui, sans-serif" font-size="16">y = x² − 1</text>
+ </g>
+</svg>

@@ -1,0 +1,26 @@
+# Android build outputs and local tooling
+/build/
+/.gradle/
+/.idea/
+local.properties
+*.iml
+*.apk
+*.aab
+*.idsig
+
+# Local signing credentials and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
