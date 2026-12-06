@@ -1,85 +1,103 @@
 <div align="center">
-<img src="assets/math-yu-banner.svg" width="100%" alt="MatH-Yu — a native Android math workspace"/>
-<p><strong>Calculate. Solve. Graph. Convert.</strong></p>
-<p>Android 8+ · Java · Native widgets &amp; Canvas · No sign-in</p>
-<p><a href="#workspace">Workspace</a> · <a href="docs/USER-GUIDE.md">User guide</a> · <a href="docs/VERIFICATION.md">Verification</a> · <a href="docs/RELEASE.md">Release checklist</a></p>
+<img src="assets/math-yu-banner.svg" width="100%" alt="MatH-Yu: Mathematics, in your hands. Original launcher mark and a quadratic graph."/>
+<p><strong>One workspace for mathematics, science and everyday calculations.</strong></p>
+<p><a href="#instruments">Instruments</a> · <a href="#try-it">Examples</a> · <a href="docs/USER-GUIDE.md">User guide</a> · <a href="#release">Release</a></p>
+<p><code>Android 8+</code> &nbsp; <code>Native Java</code> &nbsp; <code>1.0.0</code></p>
 </div>
 
-## Workspace
+<img src="assets/instruments.svg" width="100%" alt="Six tools: Calculator, Solver, Graph, Convert, Compass and Level, with mathematical examples." />
 
-MatH-Yu brings mathematical tools and everyday instruments into one native Android application, with pitch-black surfaces, warm orange accents and a touch-first mathematical keyboard.
+<sub>Illustrative feature artwork — not simulated app screenshots.</sub>
 
-### 01 — Calculator
+## Instruments
 
-Basic and scientific modes, trigonometric functions, logarithms, powers, roots, factorials, constants, RAD/DEG and calculation history. Continue from the previous answer and copy numeric results.
+### 01 / Calculator
+A focused basic calculator and a scientific keypad for advanced expressions.
 
-### 02 — Solver
+- Arithmetic, percentages, powers, roots, logarithms and factorials.
+- Trigonometry, mathematical constants and RAD/DEG modes.
+- Calculation history, previous-answer continuation and copyable results.
 
-Searchable templates for equations, inequalities, derivatives, integrals, limits and sequences. A mathematical keyboard provides function, trigonometry and calculus panels. Supported problems return results or steps; copy a result or plot supported expressions.
+### 02 / Mathematical solver
+Choose a problem template, enter its components and see a supported result or solution steps.
 
-### 03 — Interactive graph
+- Equations and inequalities, derivatives, integrals, limits and sequences.
+- Separate Basic, Functions, Trig and Calculus keyboard panels.
+- Search templates, retain drafts when switching modes, hide the keypad and copy solutions.
+- Send supported expressions directly to Graph.
 
-Plot up to five Cartesian functions or implicit equations. Pan, pinch to zoom, trace curves, inspect value tables, adjust parameter `a`, analyze intercepts and symmetry, and shade a definite integral from Solver. Focus mode expands the plot.
+### 03 / Graphing workspace
+Explore up to five Cartesian functions or implicit relations on a movable coordinate plane.
 
-### 04 — Conversion library
+- Drag, pinch to zoom, trace curves and inspect values.
+- Analyze intercepts and supported symmetry; adjust parameter `a`.
+- Plot an implicit circle, inspect a quadratic, or shade a definite integral.
+- Focus mode gives the graph more room.
 
-| Everyday | Science and engineering | Mathematics |
+### 04 / Conversion library
+
+| Everyday | Physics & engineering | Mathematics |
 | :--- | :--- | :--- |
-| Currency, GST, loans, discount, date, BMI | Length, mass, area, time, volume, speed, temperature, pressure, energy, power, force, dimensions | Numeral systems, angle, vectors, matrices, statistics |
+| Currency, GST, finance, discounts, dates, BMI | Length, mass, area, volume, speed, time, temperature, pressure, energy, power, force, dimensions, data | Angles, numeral systems, vectors, matrices, statistics |
 
-Search tools, swap units and copy values. The currency converter fetches dated ECB reference exchange rates and can use a previously saved table offline.
+Search tools, swap units and copy converted values. Currency uses dated [ECB reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml) with a saved-table fallback after a successful refresh.
 
-### 05 — Compass & level
+### 05 / Compass
+A sensor-driven magnetic heading, with cardinal directions and the ability to use a bearing in the calculator where available. Requires supported hardware and calibration. No location permission requested.
 
-Magnetic heading, surface and edge tilt using supported device sensors. No location permission. Accuracy depends on the phone, calibration and surroundings; not intended for safety-critical navigation.
+### 06 / Level
+Inspect surface or edge tilt using your phone's accelerometer. A simple visual indicator shows the measured angle. Sensor accuracy varies by device; not a safety-critical instrument.
 
 ## Try it
 
-| Tool | Example |
+| Input | Expected mathematical result |
 | :--- | :--- |
-| Solver | Differentiate sin(x²), integrate x² from 0 to 2, solve x² − 4x + 3 = 0 |
-| Graph | Plot x² + y² = 1 and trace the circle |
-| Convert | 1 °C = 33.8 °F; compare N with kg·m/s² |
+| `x² − 4x + 3 = 0` | Roots: 1 and 3 |
+| `d/dx sin(x²)` | 2x cos(x²) |
+| Integrate `x²` from 0 to 2 | 8/3 |
+| Plot `y = x² − 4x + 3` | Vertex (2, −1); x-intercepts (1, 0), (3, 0) |
+| Convert 1 °C to °F | 33.8 °F |
+| Compare N with kg·m/s² | Equivalent dimensions |
+
+These are mathematical examples, not recorded benchmark or device-test outputs.
 
 ## Device gallery
 
-Nine genuine device screenshots are preserved individually at 674 × 1536 in the local launch package. Original-resolution transfer to GitHub is pending; no compressed strips, simulated screens or broken image references are included here.
+The local launch package contains nine individual, original-resolution device captures: calculator, three solver keypads, graph, equation analysis, conversion library, compass and level. Image transfer is pending. No low-resolution collages or placeholder screenshots are used.
 
-## Engineering & verification
+## Built for Android
 
-| Suite | Checks passed |
-| :--- | ---: |
-| Calculator, math, graph and converter | 58 |
-| Relations | 24 |
-| Math pad and graph analysis | 47 |
-| UI size | 100 |
-| Converter keypad, value, GST, BMI and synthetic level | 30 |
-| Graph viewport | 10 |
-| Calculator continuation | 11 |
-| **Total** | **280 / 280** |
-
-All seven host-side suites passed during launch preparation. Independent Android rebuild was not performed because SDK Platform 35 and Build-Tools 35.0.0 were unavailable. Production APK and physical sensor checks are pending.
-
-The complete Java source, native resource files, shell build scripts and tests are in the local launch package; transfer to this repository remains pending. See the [source map](docs/PROJECT-MAP.md).
-
-## Version 1.0.0
-
-| Property | Value |
+| | |
 | :--- | :--- |
-| Platform | Native Android |
-| Minimum API | 26 (Android 8.0) |
+| Interface | Native Android widgets and Canvas |
+| Language | Java |
+| Minimum OS | Android 8 (API 26) |
 | Target API | 35 |
 | Application ID | `io.mathyu.instruments` |
-| Version code | 7 |
-| Language | Java |
-| Distribution | Signed APK pending |
+| Network | Currency rate refresh; core math tools work offline |
 
-Most tools operate offline. No account, AI service or paid API is required. MatH-Yu is not a general symbolic algebra system; graphing is Cartesian 2D, without polar, parametric, 3D or regression modes.
+No sign-in, AI dependency or paid API. Graphing is Cartesian 2D; symbolic solving supports selected forms rather than a general CAS. See the [user guide](docs/USER-GUIDE.md) for supported operations and limitations.
 
-This repository is a private launch draft. No release download or project license has been published.
+## Verification
 
-[Release notes draft](docs/RELEASE-NOTES-DRAFT.md) · [Release checklist](docs/RELEASE.md)
+**280 / 280 host-side automated checks passed** during launch preparation.
+
+[View all seven test suites and results](docs/VERIFICATION.md) · [Source map](docs/PROJECT-MAP.md)
+
+The complete Java source and tests remain in the local publishing package pending transfer. The exact signed APK and real-device sensor checks remain pending; no independent Android rebuild was performed.
+
+## Release
+
+**MatH-Yu 1.0.0** · Version code 7 · Private launch draft
+
+The signed production installer is not yet published. No unsigned or test-signed download is offered. [Release notes draft](docs/RELEASE-NOTES-DRAFT.md) · [Release checklist](docs/RELEASE.md)
 
 ---
 
-<div align="center"><strong>MatH-Yu · A native Android math workspace.</strong><br/><a href="https://github.com/Krishn4w">An independent project by Krishn4w</a></div>
+<div align="center">
+
+**MatH-Yu — Calculate. Solve. Graph. Convert.**
+
+An independent project by [Krishn4w](https://github.com/Krishn4w).
+
+</div>
