@@ -2,12 +2,21 @@
 <img src="assets/math-yu-banner.svg" width="100%" alt="MatH-Yu: Mathematics, in your hands. Original launcher mark and a quadratic graph."/>
 <p><strong>One workspace for mathematics, science and everyday calculations.</strong></p>
 <p><a href="#instruments">Instruments</a> · <a href="#try-it">Examples</a> · <a href="docs/USER-GUIDE.md">User guide</a> · <a href="#release">Release</a></p>
-<p><code>Android 8+</code> &nbsp; <code>Native Java</code> &nbsp; <code>1.0.0</code></p>
+<p><code>Android 8+</code> &nbsp; <code>Native Java</code> &nbsp; <code>1.0.1</code></p>
+
+**[Download v1.0.1 APK · 119 KB](https://github.com/krishn4w/MatH-Yu-/releases/download/v1.0.1/MatH-Yu-1.0.1.apk)** (authorized repository users only)
+
+SHA-256 (GitHub release asset metadata):
+
+```text
+3b91a18b63f392dfc9d935d5c801ac48453fbb222846d6aa22ea09f8700a8bb0
+```
+
 </div>
 
-<img src="assets/instruments.svg" width="100%" alt="Six tools: Calculator, Solver, Graph, Convert, Compass and Level, with mathematical examples." />
+<img src="assets/overview.svg" width="100%" alt="Calculate, solve, graph and measure"/>
 
-<sub>Illustrative feature artwork — not simulated app screenshots.</sub>
+<sub>Feature illustration, not an app screenshot.</sub>
 
 ## Instruments
 
@@ -84,13 +93,13 @@ No sign-in, AI dependency or paid API. Graphing is Cartesian 2D; symbolic solvin
 
 [View all seven test suites and results](docs/VERIFICATION.md) · [Source map](docs/PROJECT-MAP.md)
 
-The complete Java source and tests remain in the local publishing package pending transfer. The exact signed APK and real-device sensor checks remain pending; no independent Android rebuild was performed.
+The complete Java source and tests remain in the local publishing package pending transfer. The v1.0.1 release is now attached in GitHub. These 280 checks relate to the earlier v1.0.0 handoff; they have not been independently rerun on v1.0.1. Physical sensor checks and independent Android rebuild remain pending.
 
 ## Release
 
-**MatH-Yu 1.0.0** · Version code 7 · Private launch draft
+**MatH-Yu 1.0.1** · Private release
 
-The signed production installer is not yet published. No unsigned or test-signed download is offered. [Release notes draft](docs/RELEASE-NOTES-DRAFT.md) · [Release checklist](docs/RELEASE.md)
+A signed build is reported in the [v1.0.1 release notes](https://github.com/krishn4w/MatH-Yu-/releases/tag/v1.0.1). Repository access is required. The previous v1.0.0 handoff documentation is retained as historical build context. [Release checklist](docs/RELEASE.md)
 
 ---
 
@@ -101,3 +110,6 @@ The signed production installer is not yet published. No unsigned or test-signed
 An independent project by [Krishn4w](https://github.com/Krishn4w).
 
 </div>
+
+
+<sub>Part of the [KRISHN4W product collection](https://github.com/krishn4w#products). Documentation refreshed 7 December 2026.</sub>
