@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/math-yu-banner.svg" width="100%" alt="MatH-Yu: Mathematics, in your hands. Original launcher mark and a quadratic graph."/>
 <p><strong>One workspace for mathematics, science and everyday calculations.</strong></p>
-<p><a href="#instruments">Instruments</a> · <a href="#try-it">Examples</a> · <a href="docs/USER-GUIDE.md">User guide</a> · <a href="#release">Release</a></p>
+<p><a href="#interface-showcase">Showcase</a> · <a href="#instruments">Instruments</a> · <a href="#try-it">Examples</a> · <a href="docs/USER-GUIDE.md">User guide</a> · <a href="#release">Release</a></p>
 <p><code>Android 8+</code> &nbsp; <code>Native Java</code> &nbsp; <code>1.0.1</code></p>
 
 **[Download v1.0.1 APK · 119 KB](https://github.com/krishn4w/MatH-Yu-/releases/download/v1.0.1/MatH-Yu-1.0.1.apk)** (authorized repository users only)
@@ -17,6 +17,22 @@ SHA-256 (GitHub release asset metadata):
 <img src="assets/overview.svg" width="100%" alt="Calculate, solve, graph and measure"/>
 
 <sub>Feature illustration, not an app screenshot.</sub>
+
+## Interface showcase
+
+Six different design treatments of the mathematical instruments. The graphics are scalable feature illustrations, not installed-app screenshots or recorded sensor measurements.
+
+<a href="assets/showcase/01-calculate.svg"><img src="assets/showcase/01-calculate.svg" width="100%" alt="Calculator — AMOLED / PRODUCT"/></a>
+
+<a href="assets/showcase/02-solve.svg"><img src="assets/showcase/02-solve.svg" width="100%" alt="Solver — EDITORIAL / CALCULUS"/></a>
+
+<a href="assets/showcase/03-graph.svg"><img src="assets/showcase/03-graph.svg" width="100%" alt="Graphing — TECHNICAL / GRID"/></a>
+
+<a href="assets/showcase/04-convert.svg"><img src="assets/showcase/04-convert.svg" width="100%" alt="Converters — MODULAR / BENTO"/></a>
+
+<a href="assets/showcase/05-compass.svg"><img src="assets/showcase/05-compass.svg" width="100%" alt="Compass — INSTRUMENT / DIAL"/></a>
+
+<a href="assets/showcase/06-level.svg"><img src="assets/showcase/06-level.svg" width="100%" alt="Level — MINIMAL / SENSOR"/></a>
 
 ## Instruments
 
