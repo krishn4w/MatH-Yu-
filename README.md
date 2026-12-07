@@ -4,7 +4,7 @@
 <p><a href="#interface-showcase">Showcase</a> · <a href="#instruments">Instruments</a> · <a href="#try-it">Examples</a> · <a href="docs/USER-GUIDE.md">User guide</a> · <a href="#release">Release</a></p>
 <p><code>Android 8+</code> &nbsp; <code>Native Java</code> &nbsp; <code>1.0.1</code></p>
 
-**[Download v1.0.1 APK · 119 KB](https://github.com/krishn4w/MatH-Yu-/releases/download/v1.0.1/MatH-Yu-1.0.1.apk)** (authorized repository users only)
+**[Download v1.0.1 APK](https://github.com/krishn4w/MatH-Yu-/releases/download/v1.0.1/MatH-Yu-1.0.1.apk)**
 
 SHA-256 (GitHub release asset metadata):
 
@@ -113,9 +113,9 @@ The complete Java source and tests remain in the local publishing package pendin
 
 ## Release
 
-**MatH-Yu 1.0.1** · Private release
+**MatH-Yu 1.0.1** · Public Android release
 
-A signed build is reported in the [v1.0.1 release notes](https://github.com/krishn4w/MatH-Yu-/releases/tag/v1.0.1). Repository access is required. The previous v1.0.0 handoff documentation is retained as historical build context. [Release checklist](docs/RELEASE.md)
+The signed Android APK is available in the [v1.0.1 release](https://github.com/krishn4w/MatH-Yu-/releases/tag/v1.0.1). The previous v1.0.0 handoff documentation is retained as historical build context. [Release checklist](docs/RELEASE.md)
 
 ---
 
